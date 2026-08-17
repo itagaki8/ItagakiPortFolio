@@ -1,5 +1,5 @@
 import React from 'react';
-
+import profilImg from "./assets/images/tery.jpeg"
 // Composants SVG autonomes (aucune dépendance à installer)
 const GithubIcon = ({ className = "w-4 h-4" }) => (
   <svg className={className} fill="currentColor" viewBox="0 0 24 24">
@@ -64,7 +64,7 @@ export default function App() {
           <div className="absolute -inset-0.5 bg-gradient-to-r from-teal-500 to-blue-600 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-500"></div>
           <div className="relative w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-2 border-slate-800 bg-slate-900 flex items-center justify-center">
             <img 
-              src="../src/assets/images/tery.jpeg" 
+              src={profilImg} 
               alt="Terence Kasongo Nsenga" 
               className="w-full h-full object-cover"
               onError={(e) => {
