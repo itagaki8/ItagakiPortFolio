@@ -114,7 +114,7 @@ export default function App() {
       {/* Compétences */}
       <section id="skills" className="py-16 bg-slate-900/50 border-y border-slate-800/80">
         <div className="max-w-5xl mx-auto px-6">
-          <h3 className="text-2xl font-bold text-white mb-8 text-center md:text-left">Compétences</h3>
+          <h3 className="text-2xl font-bold text-white mb-8 text-center md:text-left">Skills</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <div className="bg-slate-900 p-6 rounded-xl border border-slate-800">
               <h4 className="font-semibold text-lg text-white mb-2">Backend Development</h4>
